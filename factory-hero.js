@@ -5,10 +5,9 @@
    The slot sits at the top of the center column (#page-thoughts), above the For You tabs and the composer, under
    the room's own brief strip when it has one: a 3:1 strip capped at 232px on desktop, a 16:9 photo edge to edge on phone.
 
-   415chat stamp, 18 November 2026: hooks below and in boot() are in this room copy only.
-   subx-factory master needs a matching follow-up (not in this PR). Hooks:
-   - mount into a pre-existing .hx-reserve figure so the feed does not shift (PR #75 390 follow-up)
-   - skip placeholder / pending items quietly; if no valid photo is present, leave the Golden Gate red backsplash
+   Hooks:
+   - mount into a pre-existing .hx-reserve figure so the feed does not shift
+   - skip placeholder / pending items quietly; if no valid photo is present, leave an optional backsplash
    - hide a slide cleanly if its image fails to load, and fall back to the backsplash if every slide fails
    - optional heroImages.backsplash and heroImages.scrim
    - optional item.modified (for example "cropped") on the credit line, same as the hub hxModified hook */
