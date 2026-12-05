@@ -1,0 +1,35 @@
+{
+  "sourceCommit": "4ca4946bc29fe5143588d283b9d35656c45c1c00",
+  "note": "Pre-existing room_static_check findings. CI prints them as warnings and fails on any new finding, a stale shell pin, or the legal-bar lint.",
+  "counts": {
+    "links": 3,
+    "site.json": 1,
+    "sitemap": 2
+  },
+  "findings": [
+    {
+      "code": "links",
+      "msg": "site.json $.heroImages.items[1].fallback path missing: /assets/hero/sf02-the-bridge-fog-1200.jpg"
+    },
+    {
+      "code": "links",
+      "msg": "site.json $.heroImages.items[1].src path missing: /assets/hero/sf02-the-bridge-fog-1200.webp"
+    },
+    {
+      "code": "links",
+      "msg": "site.json $.heroImages.items[1].srcSm path missing: /assets/hero/sf02-the-bridge-fog-600.webp"
+    },
+    {
+      "code": "site.json",
+      "msg": "$: missing required property pixel"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: appeal.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: join.html"
+    }
+  ]
+}
