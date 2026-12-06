@@ -1,0 +1,40 @@
+{
+  "sourceCommit": "460fee16872b43f2b0cc09047afaf781205951fd",
+  "note": "Pre-existing findings. CI warns on these and fails on any new finding. noindex, pii, path, lock, budget, minAge, legal and stale cannot be listed here.",
+  "counts": {
+    "links": 3,
+    "site.json": 1,
+    "sitemap": 2,
+    "stylesheet": 1
+  },
+  "findings": [
+    {
+      "code": "links",
+      "msg": "site.json $.heroImages.items[1].fallback path missing: /assets/hero/sf02-the-bridge-fog-1200.jpg"
+    },
+    {
+      "code": "links",
+      "msg": "site.json $.heroImages.items[1].src path missing: /assets/hero/sf02-the-bridge-fog-1200.webp"
+    },
+    {
+      "code": "links",
+      "msg": "site.json $.heroImages.items[1].srcSm path missing: /assets/hero/sf02-the-bridge-fog-600.webp"
+    },
+    {
+      "code": "site.json",
+      "msg": "$: missing required property pixel"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: appeal.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: join.html"
+    },
+    {
+      "code": "stylesheet",
+      "msg": "index.html: external stylesheet https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+    }
+  ]
+}
